@@ -31,9 +31,9 @@
 
 ## 回测引擎
 
-- [mementum/backtrader](https://github.com/mementum/backtrader) — 经典 Python 事件驱动回测框架 — ⭐ 23814 · `Python` · `GPL-3.0` · push 2024-08-19 **[Archived]**
+- [mementum/backtrader](https://github.com/mementum/backtrader) — 经典 Python 事件驱动回测框架 — ⭐ 23814 · `Python` · `GPL-3.0` · push 2024-08-19
 - [stefan-jansen/zipline-reloaded](https://github.com/stefan-jansen/zipline-reloaded) — Quantopian 遗产回测引擎的活跃维护后继 — ⭐ 2022 · `Python` · `Apache-2.0` · push 2026-11-25
-- [quantopian/zipline](https://github.com/quantopian/zipline) — Quantopian 遗产事件驱动回测引擎（历史源头） — ⭐ 20271 · `Python` · `Apache-2.0` · push 2024-02-13 **[Archived]**
+- [quantopian/zipline](https://github.com/quantopian/zipline) — Quantopian 遗产事件驱动回测引擎（历史源头） — ⭐ 20271 · `Python` · `Apache-2.0` · push 2024-02-13
 - [polakowo/vectorbt](https://github.com/polakowo/vectorbt) — 高性能向量化回测与分析库 — ⭐ 9960 · `Python` · `NOASSERTION` · push 2026-11-11
 
 ## 交易系统与执行
