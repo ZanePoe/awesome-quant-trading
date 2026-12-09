@@ -4,6 +4,7 @@
 > stars/license/last_push 逐字转录自 GitHub REST API 实测响应（双通道独立核验）；[Archived] = 最近 push 早于 2024-11-27（超过 2 年）。
 > 完整审计快照与逐条核验元数据见 [`data/catalog-audit.json`](data/catalog-audit.json)；条目采用 CC0-1.0 发布，各收录仓库遵循其自身开源协议。
 
+🌐 **简体中文** · [English](locales/en/README.md) · [Español](locales/es/README.md) · [Français](locales/fr/README.md) · [हिन्दी](locales/hi/README.md)
 ## Contents
 
 - [数据与数据平台](#数据与数据平台)
