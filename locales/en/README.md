@@ -1,8 +1,7 @@
 # Awesome Quant Trading [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
-> Open-source resource collection for equities and quantitative trading (v1, consolidated per the 2026-11-29 Window 1 adjudication). Style benchmarked against awesome-generative-ai.
-> stars/license/last_push are transcribed verbatim from measured GitHub REST API responses (dual-channel independent verification); [Archived] = last push earlier than 2024-11-27 (more than 2 years).
-> The full audit snapshot and per-entry verification metadata are in [`data/catalog-audit.json`](data/catalog-audit.json); entries are released under CC0-1.0, and each included repository follows its own open-source license.
+> An awesome list of open-source resources for equities and quantitative trading: data & data platforms, research frameworks, backtesting engines, trading systems & execution, quantitative computing libraries, and learning resources.
+> [Archived] = long-term unmaintained. Entries are released under CC0-1.0; each included repository follows its own open-source license.
 🌐 [简体中文](../../README.md) · **English** · [Español](../es/README.md) · [Français](../fr/README.md) · [हिन्दी](../hi/README.md)
 ## Contents
 
@@ -12,7 +11,6 @@
 - [Trading Systems & Execution](#trading-systems--execution)
 - [Quantitative Computing Libraries](#quantitative-computing-libraries)
 - [Learning Resources & Reading Lists](#learning-resources--reading-lists)
-- [Adjudicated Closed Candidates (Window 1, 2026-11-29)](#adjudicated-closed-candidates-window-1-2026-11-29)
 
 ## Data & Data Platforms
 
@@ -52,6 +50,7 @@
 - [goldmansachs/gs-quant](https://github.com/goldmansachs/gs-quant) — Goldman Sachs' open-source quantitative Python library (backtesting/portfolio/data connectors) — ⭐ 14475 · `Python` · `Apache-2.0` · push 2026-11-26
 - [matplotlib/mplfinance](https://github.com/matplotlib/mplfinance) — Matplotlib financial charting extension (candlestick charts/technical indicators) — ⭐ 4473 · `Python` · `NOASSERTION` · push 2024-08-08 **[Archived]**
 - [xgboosted/pandas-ta-classic](https://github.com/xgboosted/pandas-ta-classic) — Community-consensus successor fork of the deleted twopirllc/pandas-ta, shipped as an independent PyPI package, with 250+ technical indicators and candlestick patterns — ⭐ 494 · `Python` · `MIT` · push 2026-11-27 (included per the Window 1 adjudication)
+- [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) — Quant-trading math function library and MCP server (150 tools, option pricing / Kelly sizing callable directly), with built-in multiple-testing correction and Deflated Sharpe: feed daily-return CSVs to flag backtest overfitting — ⭐ 3814 · `Python` · `MIT` · push 2026-12-10
 
 ## Learning Resources & Reading Lists
 
@@ -59,14 +58,3 @@
 - [stefan-jansen/machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading) — Companion code repository for the book "Machine Learning for Trading" — ⭐ 22080 · `Jupyter Notebook` · `MIT` · push 2026-11-25
 - [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) — The largest Awesome list of quantitative finance resources — ⭐ 30938 · `Python` · license field measured as none · push 2026-11-27
 - [wangzhe3224/awesome-systematic-trading](https://github.com/wangzhe3224/awesome-systematic-trading) — Curated list of systematic trading and machine learning resources — ⭐ 5423 · `HTML` · `MIT` · push 2026-11-23
-
-## Adjudicated Closed Candidates (Window 1, 2026-11-29)
-
-- ~~[twopirllc/pandas-ta](https://github.com/twopirllc/pandas-ta)~~ — Adjudicated: confirmed community-consensus successor **xgboosted/pandas-ta-classic**, included in the table above under "Quantitative Computing Libraries". Adjudication basis: dual-channel blind collection plus the owner's third channel; the project_urls (Homepage/Repository/Bug Tracker) of the PyPI package pandas-ta-classic mechanically point to that repository, core-API live tests returned 200 with byte-identical responses, and a full-name search ranks it first at 494★ versus 4★ for the runner-up with no tied consensus. Verification record in `data/catalog-audit.json` (the `window1_adjudication_20261129` section).
-- ~~[enzoadduci/awesome-quantative-finance](https://github.com/enzoadduci/awesome-quantative-finance)~~ — Adjudicated: **dropped** (dual-channel unanimous). Both the original spelling and the quantitative variant return a measured 404 from the core API, the owner user also does not exist, and a full-name search finds no same-named repository; the drop stands, no new checkpoint added.
-- Post-window counts: included 28 (27+1) · pending verification 0 · dropped and closed 1 · duplicate URLs 0
-
-## Verification Notes
-
-- Dual-channel independent verification: full first-pass collection by the research analyst (30 archived raw API responses) plus a blind re-collection by an independent verifier over the 12+1 snapshot list (13 archives); over the 12 overlapping items, license/push dates matched 100% and star counts drifted only ±1 from sampling-window drift; the two repository renames were re-tested and confirmed by the owner personally.
-- Entry format and categorization follow the awesome-repo-curator spec; no fabricated URLs; every included entry has a measured HTTP 200 record.

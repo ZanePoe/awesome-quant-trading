@@ -1,8 +1,7 @@
 # Awesome Quant Trading [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
-> Collection de ressources open source sur les actions et le trading quantitatif (v1, version intégrant les décisions d'arbitrage de la fenêtre 1 du 2026-11-29). Style aligné sur awesome-generative-ai.
-> Les étoiles, la licence et la date de dernier push sont recopiés mot pour mot des réponses mesurées de l'API REST de GitHub (double vérification indépendante par deux canaux) ; `[Archived]` = dernier push antérieur au 2024-11-27 (plus de 2 ans).
-> L'instantané d'audit complet et les métadonnées de vérification article par article sont disponibles dans [`data/catalog-audit.json`](data/catalog-audit.json) ; les entrées sont publiées sous CC0-1.0 et chaque dépôt inclus reste soumis à sa propre licence open source.
+> Collection de ressources open source pour la bourse et le trading quantitatif : plateformes de données, frameworks de recherche, moteurs de backtesting, systèmes de trading et exécution, bibliothèques de calcul quantitatif et ressources d'apprentissage.
+> [Archived] = sans maintenance depuis longtemps. Les entrées sont publiées sous CC0-1.0 ; chaque dépôt inclus suit sa propre licence open source.
 🌐 [简体中文](../../README.md) · [English](../en/README.md) · [Español](../es/README.md) · **Français** · [हिन्दी](../hi/README.md)
 ## Contents
 
@@ -12,7 +11,6 @@
 - [Systèmes de trading et exécution](#systèmes-de-trading-et-exécution)
 - [Bibliothèques de calcul quantitatif](#bibliothèques-de-calcul-quantitatif)
 - [Ressources d'apprentissage et bibliographie](#ressources-dapprentissage-et-bibliographie)
-- [Candidats clos par décision (fenêtre 1, 2026-11-29)](#candidats-clos-par-décision-fenêtre-1-2026-11-29)
 
 ## Données et plateformes de données
 
@@ -52,6 +50,7 @@
 - [goldmansachs/gs-quant](https://github.com/goldmansachs/gs-quant) — Bibliothèque Python quantitative open source de Goldman Sachs (backtest, portefeuille, connecteurs de données) — ⭐ 14475 · `Python` · `Apache-2.0` · push 2026-11-26
 - [matplotlib/mplfinance](https://github.com/matplotlib/mplfinance) — Extension de graphiques financiers pour Matplotlib (chandeliers, indicateurs techniques) — ⭐ 4473 · `Python` · `NOASSERTION` · push 2024-08-08 **[Archived]**
 - [xgboosted/pandas-ta-classic](https://github.com/xgboosted/pandas-ta-classic) — Fork successeur faisant consensus dans la communauté de l'ancien twopirllc/pandas-ta (supprimé), distribué sous forme de paquet PyPI indépendant, 250+ indicateurs techniques et figures chandelières — ⭐ 494 · `Python` · `MIT` · push 2026-11-27 (inclus sur décision de la fenêtre 1)
+- [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) — Bibliothèque de fonctions mathématiques pour le trading quantitatif et serveur MCP (150 outils, valorisation d'options / dimensionnement de Kelly directement appelables), avec correction de tests multiples et Sharpe deflated intégrées : fournissez des CSV de rendements quotidiens pour détecter le surapprentissage des backtests — ⭐ 3814 · `Python` · `MIT` · push 2026-12-10
 
 ## Ressources d'apprentissage et bibliographie
 
@@ -59,14 +58,3 @@
 - [stefan-jansen/machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading) — Dépôt de code d'accompagnement du livre « Machine Learning for Trading » — ⭐ 22080 · `Jupyter Notebook` · `MIT` · push 2026-11-25
 - [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) — La plus grande liste Awesome de ressources de finance quantitative — ⭐ 30938 · `Python` · licence mesurée none · push 2026-11-27
 - [wangzhe3224/awesome-systematic-trading](https://github.com/wangzhe3224/awesome-systematic-trading) — Liste sélectionnée de ressources de trading systématique et d'apprentissage automatique — ⭐ 5423 · `HTML` · `MIT` · push 2026-11-23
-
-## Candidats clos par décision (fenêtre 1, 2026-11-29)
-
-- ~~[twopirllc/pandas-ta](https://github.com/twopirllc/pandas-ta)~~ — Décision : le successeur faisant consensus dans la communauté est confirmé être **xgboosted/pandas-ta-classic**, déjà inclus dans le tableau « Bibliothèques de calcul quantitatif » ci-dessus. Fondement de la décision : double collecte en aveugle par deux canaux + troisième canal du responsable ; les project_urls (Homepage/Repository/Bug Tracker) du paquet PyPI pandas-ta-classic pointent mécaniquement vers ce dépôt, le cœur de l'API a renvoyé 200 en test mesuré avec concordance octet pour octet, et la recherche par nom complet classe en tête 494★ contre 4★ pour le deuxième, sans consensus à égalité. Dossier de vérification dans `data/catalog-audit.json` (section `window1_adjudication_20261129`).
-- ~~[enzoadduci/awesome-quantative-finance](https://github.com/enzoadduci/awesome-quantative-finance)~~ — Décision : **exclu** (double canal concordant). L'orthographe d'origine et la variante quantitative renvoient toutes deux 404 sur le cœur de l'API en test mesuré, l'utilisateur propriétaire n'existe pas non plus, et la recherche par nom complet ne renvoie aucun dépôt homonyme ; l'exclusion est maintenue, sans nouveau point de blocage ajouté.
-- Comptage après la fenêtre : 28 inclus (27+1) · 0 en attente de vérification · 1 exclu et clos · 0 URL dupliquée
-
-## Notes de vérification
-
-- Double vérification indépendante par deux canaux : collecte initiale exhaustive par l'analyste-chercheur (30 archives de réponses API brutes) + re-collecte en aveugle d'un vérificateur indépendant sur la liste de 12+1 instantanés (13 archives) ; sur les 12 éléments chevauchants, licence et date de push concordent à 100 %, les étoiles ne dérivent que de ±1 selon la fenêtre d'échantillonnage ; les deux renommages de dépôts ont été re-testés et confirmés par le responsable lui-même.
-- Format des entrées et classification conformes à la norme awesome-repo-curator ; aucune URL fictive ; toutes les entrées incluses ont un enregistrement mesuré de HTTP 200.

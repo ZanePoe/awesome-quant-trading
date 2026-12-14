@@ -1,8 +1,7 @@
 # Awesome Quant Trading [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
-> 股票与量化交易开源资源合集（v1，2026-11-29 窗口1裁定整合版）。风格对标 awesome-generative-ai。
-> stars/license/last_push 逐字转录自 GitHub REST API 实测响应（双通道独立核验）；[Archived] = 最近 push 早于 2024-11-27（超过 2 年）。
-> 完整审计快照与逐条核验元数据见 [`data/catalog-audit.json`](data/catalog-audit.json)；条目采用 CC0-1.0 发布，各收录仓库遵循其自身开源协议。
+> 股票与量化交易开源资源合集：数据与数据平台、研究框架、回测引擎、交易系统与执行、量化计算库、学习资源与书单。
+> [Archived] = 长期无更新。条目采用 CC0-1.0 发布，各收录仓库遵循其自身开源协议。
 
 🌐 **简体中文** · [English](locales/en/README.md) · [Español](locales/es/README.md) · [Français](locales/fr/README.md) · [हिन्दी](locales/hi/README.md)
 ## Contents
@@ -13,7 +12,6 @@
 - [交易系统与执行](#交易系统与执行)
 - [量化计算库](#量化计算库)
 - [学习资源与书单](#学习资源与书单)
-- [已裁决关闭的候选](#已裁决关闭的候选窗口12026-11-29)
 
 ## 数据与数据平台
 
@@ -52,22 +50,12 @@
 - [cvxpy/cvxpy](https://github.com/cvxpy/cvxpy) — 凸优化建模语言，组合优化常用基座 — ⭐ 6403 · `C++` · `Apache-2.0` · push 2026-11-26
 - [goldmansachs/gs-quant](https://github.com/goldmansachs/gs-quant) — 高盛开源量化 Python 库（回测/组合/数据连接器） — ⭐ 14475 · `Python` · `Apache-2.0` · push 2026-11-26
 - [matplotlib/mplfinance](https://github.com/matplotlib/mplfinance) — Matplotlib 金融图表扩展（K 线/技术指标） — ⭐ 4473 · `Python` · `NOASSERTION` · push 2024-08-08 **[Archived]**
-- [xgboosted/pandas-ta-classic](https://github.com/xgboosted/pandas-ta-classic) — 原 twopirllc/pandas-ta（已删除）的社区共识后继 fork，独立 PyPI 包发行，250+ 技术指标与蜡烛图形态 — ⭐ 494 · `Python` · `MIT` · push 2026-11-27（窗口1 裁定收录）
+- [xgboosted/pandas-ta-classic](https://github.com/xgboosted/pandas-ta-classic) — 原 twopirllc/pandas-ta（已删除）的社区共识后继 fork，独立 PyPI 包发行，250+ 技术指标与蜡烛图形态 — ⭐ 494 · `Python` · `MIT` · push 2026-11-27
+- [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) — 量化交易数学函数库兼 MCP 服务（150 工具，期权定价/Kelly 仓位可直接调用），内置多重检验校正与 Deflated Sharpe，喂日收益率 CSV 即可判定回测过拟合偏差 — ⭐ 3814 · `Python` · `MIT` · push 2026-12-10
 
 ## 学习资源与书单
 
-- [《XQuant：人人都是量化交易员》](https://github.com/xingwudao/xquant-beginner) — 官方配套开源书仓库（种子锚点）：用 AI 与 Python 从零跑通回测、风险评估与因子研究 — ⭐ 901 · `TypeScript` · `NOASSERTION` · push 2026-11-02 · 独立出版页未获权威 URL，双通道以 GitHub 配套仓库为准
+- [《XQuant：人人都是量化交易员》](https://github.com/xingwudao/xquant-beginner) — 官方配套开源书仓库（种子锚点）：用 AI 与 Python 从零跑通回测、风险评估与因子研究 — ⭐ 901 · `TypeScript` · `NOASSERTION` · push 2026-11-02
 - [stefan-jansen/machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading) — 《Machine Learning for Trading》书籍配套代码仓库 — ⭐ 22080 · `Jupyter Notebook` · `MIT` · push 2026-11-25
 - [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) — 最大规模的量化金融资源 Awesome 清单 — ⭐ 30938 · `Python` · license 字段实测 none · push 2026-11-27
 - [wangzhe3224/awesome-systematic-trading](https://github.com/wangzhe3224/awesome-systematic-trading) — 系统化交易与机器学习资源精选清单 — ⭐ 5423 · `HTML` · `MIT` · push 2026-11-23
-
-## 已裁决关闭的候选（窗口1，2026-11-29）
-
-- ~~[twopirllc/pandas-ta](https://github.com/twopirllc/pandas-ta)~~ — 已裁定：确定社区共识后继 **xgboosted/pandas-ta-classic**，已收录至上表「量化计算库」。裁定依据：双通道盲采＋负责人第三通道；PyPI 包 pandas-ta-classic 的 project_urls（Homepage/Repository/Bug Tracker）机械指向该仓库，核心 API 实测 200 逐字节一致，整名检索首位 494★ 对第二名 4★ 无并列共识。核验记录见 `data/catalog-audit.json`（`window1_adjudication_20261129` 节）。
-- ~~[enzoadduci/awesome-quantative-finance](https://github.com/enzoadduci/awesome-quantative-finance)~~ — 已裁定：**剔除**（双通道一致）。原拼写与 quantitative 变体核心 API 均实测 404，owner 用户亦不存在，整名检索无同名仓库；维持剔除，不新增卡点。
-- 窗口后计数：收录 28（27+1）· 待核验 0 · 剔除关闭 1 · 重复 URL 0
-
-## 核验说明
-
-- 双通道独立核验：研究分析员全量首采（30 份 API 原始响应存档）＋ 独立核验员对 12+1 快照清单盲采复测（13 份存档），重叠 12 项 license/push 日期 100% 一致，stars 仅 ±1 的采样窗口漂移；两处仓库重命名由负责人本人复测确认。
-- 条目格式与分类符合 awesome-repo-curator 规范；无虚构 URL；全部收录条目均有实测 HTTP 200 记录。
