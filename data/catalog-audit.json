@@ -5,7 +5,7 @@
   "generated_at": "2026-11-27T09:47:53+08:00",
   "method": "双通道独立核验：研究分析员全量首采+独立核验员盲采复测；全部 URL 经 GitHub REST API 实测；stars/license/last_push 逐字转录自 API 原始响应文件（本 JSON 由脚本从原始响应机械生成，无手工转录）",
   "counts": {
-    "verified_entries": 27,
+    "verified_entries": 28,
     "pending_entries": 2,
     "raw_api_archives_researcher": 30,
     "raw_api_archives_verifier": 13,
@@ -400,6 +400,20 @@
       "archived": false,
       "channel": "github_core_api",
       "endpoint": "https://api.github.com/repos/xingwudao/xquant-beginner"
+    },
+    {
+      "full_name": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "category": "量化计算库",
+      "http_status": 200,
+      "stars": 3935,
+      "last_push": "2026-12-10T17:31:23Z",
+      "license": "MIT",
+      "language": "Python",
+      "verified_at": "2026-12-15T18:11:25+08:00",
+      "archived": false,
+      "channel": "github_core_api",
+      "endpoint": "https://api.github.com/repos/51bodila/quant-trading-math"
     }
   ],
   "pending_verification": [],
@@ -1531,5 +1545,11 @@
         "name_mismatch": false
       }
     ]
+  },
+  "dsp081_add_20261215": {
+    "dispatch": "DSP-20261214-081",
+    "added": "51bodila/quant-trading-math",
+    "note": "12-14 18:00 槽已收录 README 条目（3814★ 为当日取数快照）；本记录为 12-15 18:00 槽 GitHub core API 补录核验（3935★ star 漂移正常），counts.verified_entries 同步改为实测条目数",
+    "verified_at": "2026-12-15T18:11:25+08:00"
   }
 }
