@@ -5,7 +5,7 @@
   "generated_at": "2026-11-27T09:47:53+08:00",
   "method": "双通道独立核验：研究分析员全量首采+独立核验员盲采复测；全部 URL 经 GitHub REST API 实测；stars/license/last_push 逐字转录自 API 原始响应文件（本 JSON 由脚本从原始响应机械生成，无手工转录）",
   "counts": {
-    "verified_entries": 28,
+    "verified_entries": 29,
     "pending_entries": 2,
     "raw_api_archives_researcher": 30,
     "raw_api_archives_verifier": 13,
@@ -414,6 +414,21 @@
       "archived": false,
       "channel": "github_core_api",
       "endpoint": "https://api.github.com/repos/51bodila/quant-trading-math"
+    },
+    {
+      "full_name": "Hithink-Tech-Org/Financial-API",
+      "url": "https://github.com/Hithink-Tech-Org/Financial-API",
+      "category": "数据与数据平台",
+      "http_status": 200,
+      "stars": 6250,
+      "last_push": "2026-12-14T12:31:46Z",
+      "license": "MIT",
+      "language": "HTML",
+      "verified_at": "2026-12-16T20:05:16+0800",
+      "archived": false,
+      "channel": "github_core_api",
+      "endpoint": "https://api.github.com/repos/Hithink-Tech-Org/Financial-API",
+      "aliases_note": "POST api.github.com/repos/HiThink-Tech/Financial-API 返回 301 -> repositories/1263497845，规范名 Hithink-Tech-Org/Financial-API（curl -L 实测 200）"
     }
   ],
   "pending_verification": [],
@@ -1551,5 +1566,11 @@
     "added": "51bodila/quant-trading-math",
     "note": "12-14 18:00 槽已收录 README 条目（3814★ 为当日取数快照）；本记录为 12-15 18:00 槽 GitHub core API 补录核验（3935★ star 漂移正常），counts.verified_entries 同步改为实测条目数",
     "verified_at": "2026-12-15T18:11:25+08:00"
+  },
+  "dsp125_add_20261216": {
+    "dispatch": "DSP-20261216-125",
+    "added": "Hithink-Tech-Org/Financial-API",
+    "note": "IDEA-035 同花顺 Financial-API：GitHub core API 实测收录（6250★/MIT/HTML/push 2026-12-14T12:31:46Z，archived=false）；官方性间接佐证：npm 官方包 @hithink-tech/hithink-finance-cli 维护者邮箱域 myhexin.com（和信/同花顺系）+ README 客户端下载链接指向同花顺官方域 lumi.10jqka.com.cn + fuyao.aicubes.cn 首页 8 处自述同花顺官方；GitHub org is_verified=false 未授标，org 创建 2026-11-12 晚于 repo 创建 2026-06-09（疑迁移）。API Key 需 fuyao.aicubes.cn/admin 注册，本轮按交办未注册、限频/免费额度未实测。",
+    "verified_at": "2026-12-16T20:05:16+0800"
   }
 }

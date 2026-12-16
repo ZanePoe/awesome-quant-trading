@@ -20,6 +20,7 @@
 - [OpenBB](https://github.com/openbq-org/OpenBB) — 开源投研终端，多源数据与分析工作台（原 OpenBB-finance/OpenBB 请求 301 重定向，规范名 openbq-org/OpenBB，负责人 2026-11-27 复核确认） — ⭐ 75778 · `Python` · `NOASSERTION` · push 2026-11-25
 - [akfamily/akshare](https://github.com/akfamily/akshare) — 中文生态友好的全栈数据获取器，覆盖 A 股/期货/基金/宏观 — ⭐ 23491 · `Python` · `MIT` · push 2026-11-25
 - [alpacahq/alpaca-py](https://github.com/alpacahq/alpaca-py) — Alpaca 官方 Python SDK，免佣行情与交易 API — ⭐ 1613 · `Python` · `Apache-2.0` · push 2026-11-26
+- [Hithink-Tech-Org/Financial-API](https://github.com/Hithink-Tech-Org/Financial-API) — 同花顺官方 A 股金融数据服务，REST API/MCP/Node CLI/Python SDK 四路接入，覆盖实时行情、历史日K、涨跌停池、龙虎榜、热榜与财报（公开接入范围不含分钟K/tick/Level-2/港美股行情） — ⭐ 6250 · `HTML` · `MIT` · push 2026-12-14
 
 ## 研究框架
 
