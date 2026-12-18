@@ -19,6 +19,7 @@
 - [OpenBB](https://github.com/openbq-org/OpenBB) — Terminal open source de recherche en investissement, données multi-sources et espace de travail d'analyse (l'ancienne URL OpenBB-finance/OpenBB renvoie une redirection 301 ; nom canonique openbq-org/OpenBB, reconfirmé par le responsable le 2026-11-27) — ⭐ 75778 · `Python` · `NOASSERTION` · push 2026-11-25
 - [akfamily/akshare](https://github.com/akfamily/akshare) — Collecteur de données full stack adapté à l'écosystème sinophone, couvrant actions A, contrats à terme, fonds et macroéconomie — ⭐ 23491 · `Python` · `MIT` · push 2026-11-25
 - [alpacahq/alpaca-py](https://github.com/alpacahq/alpaca-py) — SDK Python officiel d'Alpaca, API de cotations et de trading sans commission — ⭐ 1613 · `Python` · `Apache-2.0` · push 2026-11-26
+- [Hithink-Tech-Org/Financial-API](https://github.com/Hithink-Tech-Org/Financial-API) — Service officiel de données financières d'actions A de Tonghuashun (HiThink) avec quatre modes d'accès — API REST/MCP/CLI Node/SDK Python — couvrant les cours en temps réel, les K quotidiens historiques, les listes de limite-hausse/baisse, les listes dragon-tigre, les classements de popularité et les états financiers (le périmètre public exclut les K minute/tick/Level-2 et les cours de Hong Kong et des États-Unis) — ⭐ 6250 · `HTML` · `MIT` · push 2026-12-14
 
 ## Frameworks de recherche
 

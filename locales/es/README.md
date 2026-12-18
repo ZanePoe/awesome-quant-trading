@@ -19,6 +19,7 @@
 - [OpenBB](https://github.com/openbq-org/OpenBB) — Terminal abierta de investigación de inversión con datos multi-fuente y entorno de análisis (la solicitud original a OpenBB-finance/OpenBB devuelve una redirección 301; nombre canónico openbq-org/OpenBB, reconfirmado por el responsable el 2026-11-27) — ⭐ 75778 · `Python` · `NOASSERTION` · push 2026-11-25
 - [akfamily/akshare](https://github.com/akfamily/akshare) — Captador de datos full-stack con ecosistema amigable al chino, cubre acciones A/futuros/fondos/macro — ⭐ 23491 · `Python` · `MIT` · push 2026-11-25
 - [alpacahq/alpaca-py](https://github.com/alpacahq/alpaca-py) — SDK oficial de Python de Alpaca con API de cotizaciones y trading sin comisiones — ⭐ 1613 · `Python` · `Apache-2.0` · push 2026-11-26
+- [Hithink-Tech-Org/Financial-API](https://github.com/Hithink-Tech-Org/Financial-API) — Servicio oficial de datos financieros de acciones A de Tonghuashun (HiThink) con cuatro vías de acceso — REST API/MCP/Node CLI/Python SDK — que cubre cotizaciones en tiempo real, K diario histórico, listas de límite alcista/bajista, listas dragón-tigre, rankings de popularidad y estados financieros (el alcance de acceso público excluye K de minuto/tick/Level-2/cotizaciones de Hong Kong y EE. UU.) — ⭐ 6250 · `HTML` · `MIT` · push 2026-12-14
 
 ## Marcos de investigación
 

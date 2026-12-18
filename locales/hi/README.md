@@ -19,6 +19,7 @@
 - [OpenBB](https://github.com/openbq-org/OpenBB) — ओपन-सोर्स निवेश-शोध टर्मिनल, मल्टी-सोर्स डेटा और विश्लेषण वर्कबेंच (मूल OpenBB-finance/OpenBB का अनुरोध 301 रीडायरेक्ट करता है, मानक नाम openbq-org/OpenBB, ज़िम्मेदार द्वारा 2026-11-27 को पुनः सत्यापित) — ⭐ 75778 · `Python` · `NOASSERTION` · push 2026-11-25
 - [akfamily/akshare](https://github.com/akfamily/akshare) — चीनी इकोसिस्टम के अनुकूल फुल-स्टैक डेटा एक्रेटर, ए-शेयर/फ्यूचर्स/फंड/मैक्रो को कवर करता है — ⭐ 23491 · `Python` · `MIT` · push 2026-11-25
 - [alpacahq/alpaca-py](https://github.com/alpacahq/alpaca-py) — Alpaca का आधिकारिक Python SDK, कमीशन-मुक्त कोटेशन और ट्रेडिंग API — ⭐ 1613 · `Python` · `Apache-2.0` · push 2026-11-26
+- [Hithink-Tech-Org/Financial-API](https://github.com/Hithink-Tech-Org/Financial-API) — Tonghuashun (HiThink) की आधिकारिक ए-शेयर वित्तीय डेटा सेवा, चार मार्गों से एक्सेस — REST API/MCP/Node CLI/Python SDK — जो रीयल-टाइम कोट्स, ऐतिहासिक दैनिक K, लिमिट-अप/डाउन पूल, ड्रैगन-टाइगर सूची, हॉट रैंकिंग और वित्तीय विवरण कवर करती है (सार्वजनिक एक्सेस में मिनट K/tick/Level-2/हांगकांग और अमेरिकी बाज़ार कोट्स शामिल नहीं हैं) — ⭐ 6250 · `HTML` · `MIT` · push 2026-12-14
 
 ## अनुसंधान फ्रेमवर्क
 

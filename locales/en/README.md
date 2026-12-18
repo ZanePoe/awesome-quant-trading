@@ -19,6 +19,7 @@
 - [OpenBB](https://github.com/openbq-org/OpenBB) — Open-source investment research terminal with multi-source data and an analytics workbench (the original OpenBB-finance/OpenBB request returns a 301 redirect; canonical name openbq-org/OpenBB, re-confirmed by the owner on 2026-11-27) — ⭐ 75778 · `Python` · `NOASSERTION` · push 2026-11-25
 - [akfamily/akshare](https://github.com/akfamily/akshare) — Full-stack data fetcher friendly to the Chinese ecosystem, covering A-shares/futures/funds/macro — ⭐ 23491 · `Python` · `MIT` · push 2026-11-25
 - [alpacahq/alpaca-py](https://github.com/alpacahq/alpaca-py) — Official Alpaca Python SDK with commission-free quotes and trading API — ⭐ 1613 · `Python` · `Apache-2.0` · push 2026-11-26
+- [Hithink-Tech-Org/Financial-API](https://github.com/Hithink-Tech-Org/Financial-API) — Tonghuashun (HiThink) official A-share financial data service with four access paths — REST API/MCP/Node CLI/Python SDK — covering real-time quotes, historical daily K-lines, limit-up/down pools, dragon-tiger lists, hot rankings and financial statements (the public access scope excludes minute K-lines/tick/Level-2/Hong Kong and US market quotes) — ⭐ 6250 · `HTML` · `MIT` · push 2026-12-14
 
 ## Research Frameworks
 
