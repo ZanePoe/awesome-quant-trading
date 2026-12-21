@@ -20,6 +20,7 @@
 - [akfamily/akshare](https://github.com/akfamily/akshare) — Full-stack data fetcher friendly to the Chinese ecosystem, covering A-shares/futures/funds/macro — ⭐ 23491 · `Python` · `MIT` · push 2026-11-25
 - [alpacahq/alpaca-py](https://github.com/alpacahq/alpaca-py) — Official Alpaca Python SDK with commission-free quotes and trading API — ⭐ 1613 · `Python` · `Apache-2.0` · push 2026-11-26
 - [Hithink-Tech-Org/Financial-API](https://github.com/Hithink-Tech-Org/Financial-API) — Tonghuashun (HiThink) official A-share financial data service with four access paths — REST API/MCP/Node CLI/Python SDK — covering real-time quotes, historical daily K-lines, limit-up/down pools, dragon-tiger lists, hot rankings and financial statements (the public access scope excludes minute K-lines/tick/Level-2/Hong Kong and US market quotes) — ⭐ 6250 · `HTML` · `MIT` · push 2026-12-14
+- [komako-workshop/digital-oracle](https://github.com/komako-workshop/digital-oracle) — Keyless macro and real-world price atlas with a zero-dependency MCP server and Agent Skill, aggregating 34 live sources including Polymarket, Kalshi, FRED, CFTC, GPU/LLM prices, Shanghai gold premium, shipping and A-share quotes — ⭐ 1058 · `Python` · `MIT` · push 2026-12-17
 
 ## Research Frameworks
 

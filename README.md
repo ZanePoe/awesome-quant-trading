@@ -21,6 +21,7 @@
 - [akfamily/akshare](https://github.com/akfamily/akshare) — 中文生态友好的全栈数据获取器，覆盖 A 股/期货/基金/宏观 — ⭐ 23491 · `Python` · `MIT` · push 2026-11-25
 - [alpacahq/alpaca-py](https://github.com/alpacahq/alpaca-py) — Alpaca 官方 Python SDK，免佣行情与交易 API — ⭐ 1613 · `Python` · `Apache-2.0` · push 2026-11-26
 - [Hithink-Tech-Org/Financial-API](https://github.com/Hithink-Tech-Org/Financial-API) — 同花顺官方 A 股金融数据服务，REST API/MCP/Node CLI/Python SDK 四路接入，覆盖实时行情、历史日K、涨跌停池、龙虎榜、热榜与财报（公开接入范围不含分钟K/tick/Level-2/港美股行情） — ⭐ 6250 · `HTML` · `MIT` · push 2026-12-14
+- [komako-workshop/digital-oracle](https://github.com/komako-workshop/digital-oracle) — 免 API Key 的宏观与真实世界价格图谱兼零依赖 MCP 服务/Agent Skill，聚合 Polymarket、Kalshi、FRED、CFTC、GPU/LLM 价格、上海金溢价、航运与 A 股等 34 个数据源 — ⭐ 1058 · `Python` · `MIT` · push 2026-12-17
 
 ## 研究框架
 

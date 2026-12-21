@@ -20,6 +20,7 @@
 - [akfamily/akshare](https://github.com/akfamily/akshare) — Collecteur de données full stack adapté à l'écosystème sinophone, couvrant actions A, contrats à terme, fonds et macroéconomie — ⭐ 23491 · `Python` · `MIT` · push 2026-11-25
 - [alpacahq/alpaca-py](https://github.com/alpacahq/alpaca-py) — SDK Python officiel d'Alpaca, API de cotations et de trading sans commission — ⭐ 1613 · `Python` · `Apache-2.0` · push 2026-11-26
 - [Hithink-Tech-Org/Financial-API](https://github.com/Hithink-Tech-Org/Financial-API) — Service officiel de données financières d'actions A de Tonghuashun (HiThink) avec quatre modes d'accès — API REST/MCP/CLI Node/SDK Python — couvrant les cours en temps réel, les K quotidiens historiques, les listes de limite-hausse/baisse, les listes dragon-tigre, les classements de popularité et les états financiers (le périmètre public exclut les K minute/tick/Level-2 et les cours de Hong Kong et des États-Unis) — ⭐ 6250 · `HTML` · `MIT` · push 2026-12-14
+- [komako-workshop/digital-oracle](https://github.com/komako-workshop/digital-oracle) — Atlas de prix macroéconomiques et du monde réel sans clé API, avec serveur MCP sans dépendance et Agent Skill, agrégeant 34 sources en direct : Polymarket, Kalshi, FRED, CFTC, prix GPU/LLM, prime de l'or de Shanghai, fret et cotations d'actions A — ⭐ 1058 · `Python` · `MIT` · push 2026-12-17
 
 ## Frameworks de recherche
 
